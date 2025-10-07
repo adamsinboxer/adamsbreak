@@ -1,1 +1,1 @@
-# adamsbreak
+Create a new GitHub repository called adamsbreak with read.me with content what is written in this entire prompt
